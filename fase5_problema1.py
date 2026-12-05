@@ -4,7 +4,7 @@
 # Fase 5 - Evaluación Final POA - Problema 1
 # Tema: Clasificación del nivel de compromiso de sesiones
 # Autor: Jasson Jesús Salcedo Vivero
-# Grupo: (escriba aquí su número de grupo)
+# Grupo: 213022
 # ==========================================================
 
 # ----------------------------------------------------------
